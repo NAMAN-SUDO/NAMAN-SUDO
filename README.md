@@ -1,7 +1,7 @@
 # Hey, I'm Naman Joshi 👋
 
-🎯 Goal: AI/ML Engineer | ₹2-3L/month
-📍 BCA (AI & Data Science) Final Year Student | India
+🎯 Goal: AI/ML Engineer | Open to remote roles
+📍 India | BCA (AI & Data Science) graduate | Pursuing MCA (Machine Learning)
 
 ## 🚀 Currently Learning
 - DSA (Striver A2Z)
@@ -10,12 +10,10 @@
 
 ## 🛠️ Projects
 - **Healio** — AI Health Assistant (FastAPI + Groq + MongoDB + React)
-- **secondbrain-ai** — Coming soon
 
 ## 🧰 Tech Stack
 - Python | FastAPI | MongoDB | React
 - Groq API (currently using)
-- LangChain | RAG (learning soon)
+- LangChain | RAG (learning)
 - Git | Docker (learning)
 
-## 📅 Journey Started: June 2026
